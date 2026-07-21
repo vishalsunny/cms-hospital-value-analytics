@@ -1,0 +1,12 @@
+.DS_Store
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xlsm
+
+# Raw CMS downloads (download links are documented in data/README.md)
+data/raw/*.csv
+
+# Local working and generated output folders
+work/
+outputs/
